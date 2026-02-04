@@ -41,9 +41,9 @@ word_limit = "20"
 
 function array_remove(arr,index){
 	var temp_arr = []
-	for (var i = 0;i < array_length(arr);i++){
-		if index != i {
-			array_push(temp_arr,arr[i])
+	for (var j = 0;j < array_length(arr);j++){
+		if index != j {
+			array_push(temp_arr,arr[j])
 		}
 	}
 	return temp_arr
